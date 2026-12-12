@@ -9,6 +9,25 @@
 
 {% seo %}
     {% include head-custom.html %}
+    <style>
+      #main_content {
+        min-width: 0;
+        padding-inline: clamp(1rem, 4vw, 2rem);
+        padding-bottom: 3rem;
+        line-height: 1.65;
+      }
+      #main_content h2 { margin-block: clamp(2.5rem, 6vw, 4rem) 1rem; }
+      #main_content h3 { margin-block: 2rem 0.85rem; }
+      #main_content p { margin-block: 0 1.25rem; }
+      #main_content p img {
+        display: block;
+        box-sizing: border-box;
+        max-width: 100%;
+        margin-block: 1.5rem 2rem;
+      }
+      #main_content li + li { margin-top: 0.4rem; }
+      #main_content table { margin-block: 1rem 2rem; overflow-wrap: anywhere; }
+    </style>
   </head>
 
   <body>
