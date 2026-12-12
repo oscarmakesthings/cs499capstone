@@ -34,6 +34,10 @@ Moving forward in my career, I’m becoming increasingly drawn to the more techn
 ## Software Design and Engineering
 {: #inventory}
 
+**Tech stack:** Android: Java and SQLite. iOS: Swift, SwiftUI, and SwiftData.
+
+![Inventory screen showing Notebook with 12 units in stock](materials/inventory/inventory-demo.png){: width="280"}
+
 The artifact chosen for this milestone is an Inventory Tracking app built in Java for my CS360 class here at SNHU. The app has a simple purpose, it's meant to store and keep track of items in an inventory. Users can create an account, log in, and add items with a quantity attached to them. The items can then be edited or deleted. If an item reaches a specified quantity, it's classified as low in stock and the app sends the user an SMS notification if notifications are enabled. For this enhancement, I rebuilt the Android application in Swift using SwiftUI.
 
 The purpose of translating this app was to help me learn different mobile app building strategies. I previously took an iOS development class at a local community college so I went in with some experience. For the enhancement, I rewrote the app in Swift and created a new interface using SwiftUI. The interface is cleaner and simpler. This build gave me experience working with a different language while using what I already knew about building mobile apps. I planned to meet course outcomes 3 and 4. They focus on designing software solutions and using programming tools and techniques. I think I met both outcomes by rebuilding my Android app for iOS. I had to learn how Swift and SwiftUI work for this particular use case and figure out how to recreate the features from my original app. I don't have any changes to my original plan. One interesting challenge was figuring out how to rebuild the same features using SwiftUI. The idea was the same but the language and app structure is very different. I couldn't just copy my Java code into Swift. I had to learn how the same things worked in iOS and rewrite parts of the app. I had a good time working on this project because it gave me a chance to try something new and get more experience building mobile apps, which is something I’m interested in career wise.
@@ -41,8 +45,6 @@ The purpose of translating this app was to help me learn different mobile app bu
 After receiving feedback from my instructor, I went back and compared the features of my original Android app to the new iOS app. Most of the main functionality was carried over, but there were some differences in how login and low stock notifications were handled. This was an intentional choice. I made some small improvements to input validation. I also made a manual testing document to test that the main features of the app worked. This helped me better understand the importance of testing and comparing functionality when rebuilding an application for a different platform.
 
 [Download the artifact narrative (Word)](materials/inventory/Artifact%20One%2C%20Narrative%2C%20CS499%2C%20Oscar%20Martinez.docx)
-
-![Inventory screen showing Notebook with 12 units in stock](materials/inventory/inventory-demo.png){: width="280"}
 
 ### Source code and testing
 
@@ -53,6 +55,10 @@ After receiving feedback from my instructor, I went back and compared the featur
 ## Algorithms and Data Structures
 {: #abcu}
 
+**Tech stack:** Python with CSV course data and unittest.
+
+![ABCU terminal session loading the course file and looking up Computer Science Capstone.](materials/abcu/abcu-demo.png){: width="312"}
+
 For my Algorithms and Data Structures artifact, I chose my CS300 Project One: Pseudocode and Runtime Analysis for ABCU. This project was originally done during my Data Structures and Algorithms course here at SNHU. The assignment was comparing three different data structures: a vector, hash table, and binary search tree to fit the given requirements. I created pseudocode for each one and analyzed their runtime complexity to find out which would work best. I picked this artifact because I wanted to build on what I learned in CS 300. That class was a great experience for me and I wanted to learn more as well as get more hands-on experience building algorithms in Python. My original project focused on pseudocode and analysis. I wanted to take that knowledge and apply it to actual code. For my original enhancement, I optimized three algorithm problems that I had previously solved through on LeetCode.
 
 After receiving feedback, I realized that I needed to apply what I had learned to my original project. I went back to my ABCU pseudocode and used it as the starting point for my Python application. This gave me a chance to apply different data structures and algorithms to an actual app. I was able to keep the original requirements while improving how courses are searched for and how prereq’s are checked. The program loads courses from a CSV file, prints the courses in order, and lets the user search for a course and see its prerequisites. I also built a unit test file, to build upon what I learned in my Software QA and Testing course. I made nine tests that run against the code to make sure everything is functional. All the nine tests passed.
@@ -61,9 +67,17 @@ A challenge I had was figuring out which data structures to use in my Python app
 
 I enjoyed going back to this project and taking something I had written pseudocode for and turning it into a working app. This enhancement gives me the course outcomes I picked  in Module One. For Outcome 2, I documented my work by making a runtime analysis chart showing the differences between the solutions. I was able to show how picking the right algorithm or data structure can make performance a lot better.
 
-[Download the artifact narrative (Word)](materials/abcu/Artifact%20Two%2C%20Narrative%2C%20CS499%2C%20Oscar%20Martinez.docx)
+### Runtime analysis
 
-![ABCU terminal session loading the course file and looking up Computer Science Capstone.](materials/abcu/abcu-demo.png){: width="312"}
+| Problem | Algorithm | Average Time | Extra Space |
+| --- | --- | --- | --- |
+| Course Search | Linear Search (List) | O(n) | O(1) |
+| Course Search (optimized) | Hash Map (Dictionary) | O(1) average | O(n) |
+| Prerequisite Validation | Linear Search (List) | O(n) | O(1) |
+| Prerequisite Validation (optimized) | Set | O(1) average | O(n) |
+| Course Sorting | List Sorting | O(n log n) | O(n) |
+
+[Download the artifact narrative (Word)](materials/abcu/Artifact%20Two%2C%20Narrative%2C%20CS499%2C%20Oscar%20Martinez.docx)
 
 ### Source code and runtime analysis
 
@@ -76,6 +90,10 @@ I enjoyed going back to this project and taking something I had written pseudoco
 ## Databases
 {: #national-parks}
 
+**Tech stack:** MySQL with Java and JDBC in the original app, and Python and MySQL Connector/Python in the enhanced version.
+
+![National Parks terminal session listing Crater Lake, Grand Teton, and Jasper from the sample visit records.](materials/national-parks/national-parks-demo.png){: width="364"}
+
 For my Database artifact, I chose my final Project for CIS363 Enterprise Database Systems at San Mateo Community College before I transferred to SNHU. This class counts as my CS231 Database Systems class. The original project was to build a CLI app in Java that connected to a database in MySQL. I built a National Parks database with information about the parks and had the Java command line app ask the user questions about what information they wanted to see. A user could also log information about trips and look up information about wildlife. The data was pre-filled with information from my wife and I’s trips to national parks. It taught me a lot and I wanted to improve on the project.
 
 For the enhancement, I translated the app to a Python command line app. I added a ton of improvements to the functionality of the app. For starters, I added another nine national parks to the database for a more informational search. The original app had a lot of admittedly sloppy user input handling practices. There was an instance where a user had to type out a full park name to search it. This could lead to a lot of errors if the user typed anything but the exact name in perfect string format (Yellowstone National Park vs. yellowstone, yellowstone nationalpark, YellowStone Park, etc.). I added a simple numbered list that shows parks and has the user pick a number. I added other input validation functions as well, to deal with things like emails, names, numbers, etc. Python has a much simpler syntax to deal with building this out than Java, which is one of the reasons I chose it. I also created a test file, using tactics I learned in CS320 (Software Testing, Automation, and QA).
@@ -85,8 +103,6 @@ I focused on course outcomes four (using well founded techniques to solve comput
 I had a large hurdle revisiting this old code and trying to translate it into Python. While this codebase was fairly simple and straightforward to read and understand, I still had trouble rewiring the conceptual ideas into Python. The largest challenge for me was fixing all of the input validation. It was definitely a problem to solve whether I should validate input and keep the same program design or rewrite certain functionality into something simpler. I did that in a few places. I also got more experience working with SQL and learning what should be handled by the app and what should be handled by the database. I'm happy with how far this project has come since I originally built it.
 
 [Download the artifact narrative (Word)](materials/national-parks/Artifact%20Three%2C%20Narrative%2C%20CS499%2C%20Oscar%20Martinez.docx)
-
-![National Parks terminal session listing Crater Lake, Grand Teton, and Jasper from the sample visit records.](materials/national-parks/national-parks-demo.png){: width="364"}
 
 ### Source code and testing
 
