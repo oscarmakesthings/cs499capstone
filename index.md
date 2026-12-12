@@ -44,8 +44,6 @@ After receiving feedback from my instructor, I went back and compared the featur
 
 ![Inventory screen showing Notebook with 12 units in stock](materials/inventory/inventory-demo.png){: width="280"}
 
-*After adding 12 notebooks, the Stock list shows the saved quantity.*
-
 ### Source code and testing
 
 - [Original Android project on GitHub]({{ site.github.repository_url }}/tree/HEAD/_artifacts/inventory/android)
@@ -66,8 +64,6 @@ I enjoyed going back to this project and taking something I had written pseudoco
 [Download the artifact narrative (Word)](materials/abcu/Artifact%20Two%2C%20Narrative%2C%20CS499%2C%20Oscar%20Martinez.docx)
 
 ![ABCU terminal session loading the course file and looking up Computer Science Capstone.](materials/abcu/abcu-demo.png){: width="312"}
-
-*The course loader reads 22 courses from the CSV and finds CS218 as the prerequisite for CS499.*
 
 ### Source code and runtime analysis
 
@@ -91,8 +87,6 @@ I had a large hurdle revisiting this old code and trying to translate it into Py
 [Download the artifact narrative (Word)](materials/national-parks/Artifact%20Three%2C%20Narrative%2C%20CS499%2C%20Oscar%20Martinez.docx)
 
 ![National Parks terminal session listing Crater Lake, Grand Teton, and Jasper from the sample visit records.](materials/national-parks/national-parks-demo.png){: width="364"}
-
-*The most-visited parks report returns three parks with one recorded visit each in the project’s sample database.*
 
 ### Source code and testing
 
