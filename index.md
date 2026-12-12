@@ -22,6 +22,8 @@ For my ePortfolio, I chose three projects from my computer science education tha
 
 Moving forward in my career, I’m becoming increasingly drawn to the more technical aspects of computer science and even engineering. I’m considering pursuing a master’s degree to further my technical education. I’m particularly interested in software engineering and where it meets the physical world. I’m excited seeing the changes and advancements in the field. Completing my degree as a first generation graduate is something I'm very proud of. I look forward to continuing to learn and grow as a software engineer over the course of my career.
 
+[Download the professional self-assessment (Word)](materials/self-assessment/Professional%20Self%20Assesment%2C%20CS499%2C%20Oscar%20Martinez.docx)
+
 ### Capstone artifacts and code review
 
 - [Inventory App (Software Design and Engineering)](#inventory)
@@ -37,6 +39,8 @@ The artifact chosen for this milestone is an Inventory Tracking app built in Jav
 The purpose of translating this app was to help me learn different mobile app building strategies. I previously took an iOS development class at a local community college so I went in with some experience. For the enhancement, I rewrote the app in Swift and created a new interface using SwiftUI. The interface is cleaner and simpler. This build gave me experience working with a different language while using what I already knew about building mobile apps. I planned to meet course outcomes 3 and 4. They focus on designing software solutions and using programming tools and techniques. I think I met both outcomes by rebuilding my Android app for iOS. I had to learn how Swift and SwiftUI work for this particular use case and figure out how to recreate the features from my original app. I don't have any changes to my original plan. One interesting challenge was figuring out how to rebuild the same features using SwiftUI. The idea was the same but the language and app structure is very different. I couldn't just copy my Java code into Swift. I had to learn how the same things worked in iOS and rewrite parts of the app. I had a good time working on this project because it gave me a chance to try something new and get more experience building mobile apps, which is something I’m interested in career wise.
 
 After receiving feedback from my instructor, I went back and compared the features of my original Android app to the new iOS app. Most of the main functionality was carried over, but there were some differences in how login and low stock notifications were handled. This was an intentional choice. I made some small improvements to input validation. I also made a manual testing document to test that the main features of the app worked. This helped me better understand the importance of testing and comparing functionality when rebuilding an application for a different platform.
+
+[Download the artifact narrative (Word)](materials/inventory/Artifact%20One%2C%20Narrative%2C%20CS499%2C%20Oscar%20Martinez.docx)
 
 ![Inventory screen showing Notebook with 12 units in stock](materials/inventory/inventory-demo.png){: width="280"}
 
@@ -59,15 +63,17 @@ A challenge I had was figuring out which data structures to use in my Python app
 
 I enjoyed going back to this project and taking something I had written pseudocode for and turning it into a working app. This enhancement gives me the course outcomes I picked  in Module One. For Outcome 2, I documented my work by making a runtime analysis chart showing the differences between the solutions. I was able to show how picking the right algorithm or data structure can make performance a lot better.
 
+[Download the artifact narrative (Word)](materials/abcu/Artifact%20Two%2C%20Narrative%2C%20CS499%2C%20Oscar%20Martinez.docx)
+
 ![ABCU terminal session loading the course file and looking up Computer Science Capstone.](materials/abcu/abcu-demo.png){: width="312"}
 
 *The course loader reads 22 courses from the CSV and finds CS218 as the prerequisite for CS499.*
 
 ### Source code and runtime analysis
 
-- [Original pseudocode and analysis on GitHub (Word)]({{ site.github.repository_url }}/blob/HEAD/materials/abcu/original.docx)
+- [Original pseudocode and analysis on GitHub (Word)]({{ site.github.repository_url }}/blob/HEAD/materials/abcu/Artifact%20Two%2C%20Original%2C%20CS499%2C%20Oscar%20Martinez.docx)
 - [Enhanced Python source on GitHub]({{ site.github.repository_url }}/blob/HEAD/_artifacts/abcu/python/artifact_two.py)
-- [Enhanced runtime analysis (Word)](materials/abcu/runtime.docx)
+- [Enhanced runtime analysis (Word)](materials/abcu/Artifact%20Two%2C%20Runtime%20Analysis%2C%20Oscar%20Martinez%2C%20CS499.docx)
 - [Course loader tests]({{ site.github.repository_url }}/blob/HEAD/_artifacts/abcu/python/test.py)
 - [Course data (CSV)]({{ site.github.repository_url }}/blob/HEAD/_artifacts/abcu/python/courses.csv)
 
@@ -82,13 +88,15 @@ I focused on course outcomes four (using well founded techniques to solve comput
 
 I had a large hurdle revisiting this old code and trying to translate it into Python. While this codebase was fairly simple and straightforward to read and understand, I still had trouble rewiring the conceptual ideas into Python. The largest challenge for me was fixing all of the input validation. It was definitely a problem to solve whether I should validate input and keep the same program design or rewrite certain functionality into something simpler. I did that in a few places. I also got more experience working with SQL and learning what should be handled by the app and what should be handled by the database. I'm happy with how far this project has come since I originally built it.
 
+[Download the artifact narrative (Word)](materials/national-parks/Artifact%20Three%2C%20Narrative%2C%20CS499%2C%20Oscar%20Martinez.docx)
+
 ![National Parks terminal session listing Crater Lake, Grand Teton, and Jasper from the sample visit records.](materials/national-parks/national-parks-demo.png){: width="364"}
 
 *The most-visited parks report returns three parks with one recorded visit each in the project’s sample database.*
 
 ### Source code and testing
 
-- [Original Java source on GitHub (password redacted)]({{ site.github.repository_url }}/blob/HEAD/_artifacts/national-parks/original/NationalParksApp.java.txt)
+- [Original Java source on GitHub]({{ site.github.repository_url }}/blob/HEAD/_artifacts/national-parks/original/NationalParksApp.java)
 - [Enhanced Python source on GitHub]({{ site.github.repository_url }}/blob/HEAD/_artifacts/national-parks/python/main.py)
 - [Database schema and seed data (public copy)]({{ site.github.repository_url }}/blob/HEAD/_artifacts/national-parks/python/database/national_parks.sql)
 - [Python tests]({{ site.github.repository_url }}/blob/HEAD/_artifacts/national-parks/python/test_main.py)

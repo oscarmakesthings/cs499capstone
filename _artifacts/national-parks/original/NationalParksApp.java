@@ -5,7 +5,7 @@ public class NationalParksApp {
 
     static final String JDBC_URL = "jdbc:mysql://localhost:3306/NationalParks?useSSL=false&serverTimezone=UTC";
     static final String USER = "root";
-    static final String PASSWORD = "[redacted]";
+    static final String PASSWORD = "kenobi1111";
 
     public static void main(String[] args) {
 
@@ -18,7 +18,7 @@ public class NationalParksApp {
             conn = DriverManager.getConnection(
                     "jdbc:mysql://localhost:3306/NationalParks?useSSL=false&serverTimezone=UTC",
                     "root",
-                    "[REDACTED]");
+                    "kenobi1111");
 
             boolean running = true;
 
