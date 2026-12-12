@@ -94,7 +94,7 @@ I enjoyed going back to this project and taking something I had written pseudoco
 - [Original pseudocode and analysis on GitHub (Word)]({{ site.github.repository_url }}/blob/HEAD/materials/abcu/Artifact%20Two%2C%20Original%2C%20CS499%2C%20Oscar%20Martinez.docx)
 - [Enhanced Python source on GitHub]({{ site.github.repository_url }}/blob/HEAD/_artifacts/abcu/python/artifact_two.py)
 - [Enhanced runtime analysis (Word)](materials/abcu/Artifact%20Two%2C%20Runtime%20Analysis%2C%20Oscar%20Martinez%2C%20CS499.docx)
-- [Course loader tests]({{ site.github.repository_url }}/blob/HEAD/_artifacts/abcu/python/test.py)
+- [ABCU course loader tests (7 passed)]({{ site.github.repository_url }}/blob/HEAD/_artifacts/abcu/python/test.py)
 - [Course data (CSV)]({{ site.github.repository_url }}/blob/HEAD/_artifacts/abcu/python/courses.csv)
 
 ## Databases
@@ -124,7 +124,7 @@ I had a large hurdle revisiting this old code and trying to translate it into Py
 - [Original Java source on GitHub]({{ site.github.repository_url }}/blob/HEAD/_artifacts/national-parks/original/NationalParksApp.java)
 - [Enhanced Python source on GitHub]({{ site.github.repository_url }}/blob/HEAD/_artifacts/national-parks/python/main.py)
 - [Database schema and seed data (public copy)]({{ site.github.repository_url }}/blob/HEAD/_artifacts/national-parks/python/database/national_parks.sql)
-- [Python tests]({{ site.github.repository_url }}/blob/HEAD/_artifacts/national-parks/python/test_main.py)
+- [National Parks input validation tests (6 passed)]({{ site.github.repository_url }}/blob/HEAD/_artifacts/national-parks/python/test_main.py)
 
 ## Code Review
 {: #code-review}
