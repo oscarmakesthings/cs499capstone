@@ -31,7 +31,7 @@ Moving forward in my career, I’m becoming increasingly drawn to the more techn
 - [National Parks (Databases)](#national-parks)
 - [Code Review](#code-review)
 
-## Software Design and Engineering
+## Inventory App: Software Design and Engineering
 {: #inventory}
 
 **Tech stack:** Android: Java and SQLite. iOS: Swift, SwiftUI, and SwiftData.
@@ -57,7 +57,7 @@ After receiving feedback from my instructor, I went back and compared the featur
 - [Enhanced iOS project on GitHub]({{ site.github.repository_url }}/tree/HEAD/_artifacts/inventory/ios)
 - [iOS manual testing checklist (18 of 18 checks passed)]({{ site.github.repository_url }}/blob/HEAD/_artifacts/inventory/ios/manual-testing.md)
 
-## Algorithms and Data Structures
+## ABCU Course Loader: Algorithms and Data Structures
 {: #abcu}
 
 **Tech stack:** Python with CSV course data and unittest.
@@ -97,7 +97,7 @@ I enjoyed going back to this project and taking something I had written pseudoco
 - [ABCU course loader tests (7 passed)]({{ site.github.repository_url }}/blob/HEAD/_artifacts/abcu/python/test.py)
 - [Course data (CSV)]({{ site.github.repository_url }}/blob/HEAD/_artifacts/abcu/python/courses.csv)
 
-## Databases
+## National Parks: Databases
 {: #national-parks}
 
 **Tech stack:** MySQL with Java and JDBC in the original app, and Python and MySQL Connector/Python in the enhanced version.
