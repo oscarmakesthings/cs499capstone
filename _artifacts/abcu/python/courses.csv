@@ -1,0 +1,22 @@
+CS110,Fundamentals of Programming
+CS210,Programming Languages,IT145
+CS218,Data Structure and Algorithms,CS210,MAT230
+CS230,Operating Platforms,CS210
+CS231,Database Systems,CS110
+CS250,Software Development Lifecycle,IT145
+CS255,System Analysis and Design,IT145
+CS305,Software Security,IT145
+CS320,Software Testing Automation and Quality Assurance,IT145
+CS330,Computational Graphics and Visualization,CS210
+CS340,Client/Server Development,CS320
+CS360,Mobile Architecture and Programming,IT145
+CS370,Current and Emerging Trends in Computer Science,CS218
+CS465,Full Stack Development I,CS340
+CS499,Computer Science Capstone,CS218
+IT145,Foundation in Application Development,CS110
+MAT142,Precalculus with Limits
+MAT225,Calculus I: Single-Variable Calculus,MAT142
+MAT230,Discrete Mathematics
+MAT241,Modern Statistics with Software
+MAT350,Applied Linear Algebra,MAT225
+PHY150,Introductory Physics: Mechanics,MAT142,MAT225
